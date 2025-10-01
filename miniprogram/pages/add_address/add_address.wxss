@@ -1,0 +1,39 @@
+/* pages/add_address/add_address.wxss */
+.inpItem{
+    display: flex;
+    padding: 20rpx 30rpx;
+}
+.title{
+    font-size: 32rpx;
+    font-weight: bold;
+    width: 150rpx;
+    line-height: 80rpx;
+}
+.inp{
+    width: calc(100% - 150rpx);
+    background-color: #f0f0f0;
+    box-sizing: border-box;
+    font-size: 30rpx;
+}
+
+.inpItem input{
+    height: 80rpx;
+    padding: 0 20rpx;
+}
+.inpItem textarea{
+    padding: 20rpx;
+    height: 250rpx;
+}
+.default{
+    margin:30rpx;
+}
+.save{
+    width: 80%;
+    height: 80rpx;
+    line-height: 80rpx;
+    text-align: center;
+    color: #fff;
+    background-color: #e4394c;
+    margin: 100rpx auto 0;
+    border-radius: 40rpx;
+}

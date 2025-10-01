@@ -1,0 +1,86 @@
+/* pages/goodsdetail/goodsdetail.wxss */
+/* 轮播图样式 */
+.detailSwiper{
+    /* vw:1vw等于视口宽度的1% */
+    /* height: 60vw;相当于页面宽度的60% */
+    text-align: center;
+}
+.detailSwiper image{
+    width: 60%;
+}
+/*价格样式*/
+.goodPrice,
+.picDetailTitle{
+    color: #e4393c;
+    font-size: 36rpx;
+    font-weight: bold;
+    padding:20rpx;
+}
+/*名称和收藏样式*/
+.goodsInfo{
+    display: flex;
+    border-top: 4rpx solid #ededed;
+    border-bottom:4rpx solid #ededed;
+    padding:15rpx 20rpx;
+    font-size: 32rpx;
+}
+.goodsInfo .goodsName{
+    width: calc(100% - 100rpx);
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+.goodsInfo .goodsLike{
+    width: 100rpx;
+    text-align: center;
+    border-left: 1px solid #ccc;
+    box-sizing: border-box;
+}
+.goodsInfo .goodsLike .iconfont{
+    font-size: 40rpx;
+}
+/*加入购物车样式*/
+.footerTool{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100rpx;
+    display: flex;
+    /*background-color: #f00;*/
+    border-top: 4rpx solid #eded;
+    background-color: white;
+}
+.footerTool .toolItem{
+    flex:1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 24rpx;
+    position: relative;
+}
+.footerTool .toolItem button{
+    padding:0;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+.footerTool .addCartBtn{
+    background-color: #fbcd4e;
+    color: #fff;
+    flex:2;
+    font-size: 28rpx;
+    font-weight: bold;
+}
+.footerTool .buyBtn{
+    background-color: #e4393c;
+    color: #fff;
+    flex: 2;
+    font-size: 28rpx;
+    font-weight: bold;
+}

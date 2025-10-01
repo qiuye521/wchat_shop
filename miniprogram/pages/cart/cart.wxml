@@ -1,0 +1,49 @@
+<view class="cartContent">
+<!--有购物车显示部分-->
+<view class="cartList"wx:if="{{cartData.length != 0}}">
+    <view class="cartItem" wx:for="{{cartData}}" wx:key="index">
+        <!-- 复选框 -->
+        <checkbox-group bindchange="selectGoods"data-index="{{index}}">
+        <checkbox checked="{{item.checked}}"></checkbox>
+        </checkbox-group>
+        <!-- 图片 -->
+        <view class="goodsImg">
+        <image src="{{item.goods_small_logo}}" mode="widthFix"></image>
+        </view>
+        <!--商品信息-->
+        <view class="goodsMsg">
+        <!-- 商品名字 -->
+        <view class="goodsName">{{item.goods_name}}</view>
+        <view class="priceNum">
+        <!-- 商品价格 -->
+        <view class="goodsPrice">￥{{item.goods_price}}</view>
+        <!--商品数量-->
+        <view class="goodsNum">
+            <view class="numBtn"bindtap="goodsNumChange"data-index="{{index}}"data-msg="{{-1}}">-</view>
+            <view class="num">{{item.num}}</view>
+            <view class="numBtn"bindtap="goodsNumChange"data-index="{{index}}"data-msg="{{1}}">+</view>
+        </view>
+        </view>
+        </view>
+    </view>
+</view>
+    <!--没有登录或购物车没有商品数据时显示的部分-->
+    <view class="noGoodsData"wx:else>
+        <image mode="widthFix" src="https://bpic.588ku.com/element_origin_min_pic/19/03/07/f81d48890f3884ecca7e3237d5c5c3e2.jpg"></image>
+    </view>
+</view>
+<!-- 底部 -->
+<view class="cartFooter">
+    <!-- 全选框 -->
+    <checkbox-group bindchange="allSelectChange">
+        <checkbox checked="{{allSelect}}">全选</checkbox>
+    </checkbox-group>
+    <!--价格-->
+    <view class="cartPrice">
+        <view class="allPrice">合计：<text>￥{{totaPrice}}</text>
+        </view>
+        <view class="orderBuyBtn"bindtap="payGoods">结算
+        <text wx:if="{{totaNum != 0}}">({{totaNum}})</text></view>
+    </view>
+
+</view>

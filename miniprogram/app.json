@@ -1,0 +1,53 @@
+{
+    "entryPagePath": "pages/user/user",
+    "pages": [
+        "pages/user/user",
+        "pages/index/index",
+        "pages/cart/cart",
+        "pages/sort/sort",
+        "components/Search/Search",
+        "pages/goodslist/goodslist",
+        "pages/goodsdetail/goodsdetail",
+        "pages/pay/pay",
+        "pages/addresslist/addresslist",
+        "pages/add_address/add_address"
+    ],
+    "window": {
+        "backgroundColor": "#F6F6F6",
+        "backgroundTextStyle": "light",
+        "navigationBarBackgroundColor": "#e4393c",
+        "navigationBarTitleText": "小成长",
+        "navigationBarTextStyle": "white"
+    },
+    "tabBar": {
+        "list": [
+            {
+                "pagePath": "pages/index/index",
+                "text": "首页",
+                "iconPath": "./icons/icons/home.png",
+                "selectedIconPath": "./icons/icons/home-o.png"
+            },
+            {
+                "pagePath": "pages/sort/sort",
+                "text": "分类",
+                "iconPath": "./icons/icons/category.png",
+                "selectedIconPath": "./icons/icons/category-o.png"
+            },
+            {
+                "pagePath": "pages/cart/cart",
+                "text": "购物车",
+                "iconPath": "./icons/icons/cart.png",
+                "selectedIconPath": "./icons/icons/cart-o.png"
+            },
+            {
+                "pagePath": "pages/user/user",
+                "text": "我的",
+                "iconPath": "./icons/icons/my.png",
+                "selectedIconPath": "./icons/icons/my-o.png"
+            }
+        ],
+        "selectedColor": "#e4393c"
+    },
+    "sitemapLocation": "sitemap.json",
+    "style": "v2"
+}

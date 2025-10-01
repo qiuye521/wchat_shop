@@ -1,0 +1,40 @@
+/* pages/addresslist/addresslist.wxss */
+.listItem{
+    padding:20rpx 30rpx;
+    border-bottom: 3rpx solid #ededed;
+}
+.info{
+    display: flex;
+    height: 70rpx;
+    align-items:center;
+}
+.name{
+    font-size: 32rpx;
+    font-weight: bold;
+}
+.phone{
+    color: #ccc;
+    font-size: 28rpx;
+    margin: 0 10rpx;
+}
+.default{
+    font-size: 20rpx;
+    color: #fff;
+    background-color: #e4393c;
+    padding: 5rpx 10rpx;
+    border-radius: 10rpx;
+}
+.add{
+    width: 400rpx;
+    height: 80rpx;
+    line-height: 80rpx;
+    text-align: center;
+    position: fixed;
+    bottom: 40rpx;
+    left: 50%;
+    margin-left: -200rpx;
+    font-size: 28rpx;
+    color: #fff;
+    background-color: #e4394c;
+    border-radius: 40rpx;
+}

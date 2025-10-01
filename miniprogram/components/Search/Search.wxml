@@ -1,0 +1,4 @@
+<!--components/Search.wxml-->
+<view class="searchBox">
+<navigator>搜索</navigator>
+</view>

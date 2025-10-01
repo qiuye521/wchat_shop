@@ -1,0 +1,17 @@
+/* components/Tabs/Tabs.wxss */
+.tabsTitle{
+    display: flex;
+    justify-content:space-around;
+}
+.tabsTitle .tabsItem{
+    flex: 1;
+    line-height: 80rpx;
+    text-align: center;
+    font-size: 32rpx;
+    box-sizing: border-box;
+}
+/*激活样式*/
+.tabsTitle .active{
+    color: #e4393c;
+    border-bottom: 5rpx solid #e4393c;
+}

@@ -1,0 +1,13 @@
+<!--地址列表-->
+<view class="addressList">
+    <view class="listItem"wx:for="{{addressData}}" wx:key="index"bindtap="selectAddress"data-index="{{index}}">
+        <view class="info">
+            <text class="name">{{item.name}}</text>
+            <text class="phone">{{item.phone}}</text>
+            <text class="default"wx:if="{{item.isDefault}}">默认</text>
+        </view>
+        <view class="detail">{{item.detailAddress}}</view>
+    </view>
+</view>
+<!--添加地址的按钮-->
+<navigator class="add"url="/pages/add_address/add_address">+ 添加收货地址</navigator>

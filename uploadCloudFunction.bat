@@ -1,0 +1,1 @@
+"D:\download_word\wechat\微信web开发者工具\cli.bat" cloud functions deploy --e cloud1-6g18ncns27331c19 --n quickstartFunctions --r --project "D:\download_word\wechat\wechat_shop" --report_first --report

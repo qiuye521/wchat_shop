@@ -1,0 +1,10 @@
+{
+  "usingComponents": {
+    "Search":"../../components/Search/Search",
+    "Tabs":"../../components/Tabs/Tabs"
+  },
+  "navigationBarTitleText": "商品列表",
+  "enablePullDownRefresh": true,
+  "backgroundColor": "#e4393c"
+
+}

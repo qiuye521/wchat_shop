@@ -1,0 +1,12 @@
+<!--pages/list/list.wxml-->
+<swiper class="swiper-container" indicator-dots autoplay="true" interval="3000" circular="true">
+    <swiper-item>
+        <view class="item">A</view>
+    </swiper-item>
+    <swiper-item>
+        <view class="item">B</view>
+    </swiper-item>
+    <swiper-item>
+        <view class="item">C</view>
+    </swiper-item>
+</swiper>

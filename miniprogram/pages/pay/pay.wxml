@@ -1,0 +1,35 @@
+<!--地址-->
+<navigator class="listItem"url="/pages/addresslist/addresslist?ispay=1">
+    <view class="info">
+        <text class="name">{{address.name}}</text>
+        <text class="phone">{{address.phone}}</text>
+    </view>
+    <view class="detail">{{address.detailAddress}}</view>
+</navigator>
+<!--商品列表-->
+<view class="goodsList">
+    <view class="goodsItem"wx:for="{{payListData}}" wx:key="index">
+        <view class="goodsImg">
+            <image src="{{item.goods_small_logo}}"></image>
+        </view>
+        <view class="goodsInfo">
+            <view class="goodsName">{{item.goods_name}}
+            </view>
+            <view class="priceNum">
+                <text class="price">￥{{item.goods_price}}</text>
+                <text class="num">×{{item.num}}</text>
+            </view>
+        </view>
+    </view>
+</view>
+<!-- 底部 -->
+<view class="cartFooter">
+ <!--价格-->
+    <view class="cartPrice">
+        <view class="allPrice">合计：<text>￥{{totaPrice}}</text>
+        </view>
+        <view class="orderBuyBtn"bindtap="orderPay">
+        结算<text wx:if="{{totaNum != 0}}">({{totaNum}})</text></view>
+    </view>
+
+</view>

@@ -1,0 +1,55 @@
+/* pages/sort/sort.wxss */
+.sortContent{
+    /*calc():css的计算函数，可以进行加减乘除运算，注意书写时运算符左右两侧一定要空格隔开*、
+    /*视口单位中的“视口”，桌面端指的是浏览器的可视区域；移动端指的是viewport中的layout viewport，“视区”所指浏览器内部的可视区域大小，即window.innerwidth/window.innerheight大小，不包含任务栏标题栏以及底部工具栏的浏览器区域大小*/
+    /*vh:1vh等于视口高度的1%*/
+    height: calc(100vh - 100rpx);
+    display: flex;
+}
+/*左边菜单样式*/
+.leftMenu{
+    height: 100%;
+    line-height: 80rpx;
+    text-align: center;
+    font-size: 32rpx;
+    width: 200rpx;
+}
+/*激活的菜单样式*/
+.leftMenu .active{
+    color: #e4393c;
+}
+/*右边内容样式*/
+.rightContent{
+    width: calc(100% - 200rpx);
+    height: 100%;
+}
+.goodsTitle{
+    text-align: center;
+    padding: 20rpx 0;
+    font-size: 32rpx;
+}
+.goodsTitle .line{
+    color: #ccc;
+    padding: 0 10rpx;
+}
+.goodsList{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    padding-bottom: 20rpx;
+}
+.goodsList navigator{
+    width: 33.33%;
+}
+.goodsList navigator .goodsImg{
+        height: 130rpx;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+}
+.goodsList navigator .goodsImg image{
+    width: 60%;
+}
+.goodsList .goodsName{
+    font-size: 28rpx;
+}

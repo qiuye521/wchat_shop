@@ -1,0 +1,35 @@
+/* pages/goodslist/goodslist.wxss */
+.goodsItem{
+    display: flex;
+    border-bottom: 4rpx solid #ededed;
+    margin-top: 20rpx;
+    padding-bottom: 20rpx;
+    padding-left: 10rpx;
+}
+.goodsItem .goodsImg{
+    width: 200rpx;
+    height: 200rpx;
+}
+.goodsItem .goodsImg image{
+    width: 100%;
+}
+.goodsItem .goodsInfo{
+    width: calc(100% - 200rpx);
+    padding: 0 30rpx;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.goodsItem .goodsInfo .goodsName{
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    font-size: 32rpx;
+}
+.goodsItem .goodsInfo .goodsPrice{
+    color: #e4393c;
+    font-weight: bold;
+    font-size: 28rpx;
+}

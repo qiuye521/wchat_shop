@@ -1,0 +1,105 @@
+/* pages/cart/cart.wxss */
+/* 没有登录或购物车没有商品数据时显示的部分的样式 */
+/* .cartContent{
+    padding-bottom: 110rpx;
+}
+.noGoodsData{
+    margin-top: 100rpx;
+} */
+.noGoodsData image{
+    width: 100%;
+}
+/* 有购物车显示部分 */
+.cartItem{
+    display: flex;
+    padding: 20rpx;
+    border-bottom: 3rpx solid #ededed;
+}
+.cartItem checkbox-group{
+    width:80rpx ;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cartItem .goodsImg{
+    width: 200rpx;
+    height: 200rpx;
+    background-color: #f00;
+}
+.cartItem .goodsImg image{
+    width: 100%;
+}
+.goodsMsg{
+    width: calc(100% - 280rpx);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* padding-left: 20rpx;
+    box-sizing: border-box; */
+}
+.goodsMsg .goodsName{
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+.priceNum{
+    display: flex;
+    justify-content: space-between;
+}
+.priceNum .goodsPrice{
+    color: #e4393c;
+    font-size: 32rpx;
+    font-weight: bold;
+}
+.priceNum .goodsNum{
+    display: flex;
+}
+.priceNum .goodsNum .numBtn{
+    border:1px solid #000;
+    width: 40rpx;
+    height: 40rpx;
+    font-size: 36rpx;
+    line-height: 40rpx;
+    text-align: center;
+}
+.priceNum .goodsNum .num{
+    margin: 0 8rpx;
+    font-size:32rpx;
+}
+/* 底部样式 */
+.cartFooter{
+    position:fixed;
+    bottom: 0;
+    left: 0;
+    height: 100rpx;
+    background-color: #fff;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 4rpx solid #ededed;
+    font-size: 28rpx;
+}
+.cartFooter checkbox-group{
+    padding-left: 20rpx;
+}
+.cartFooter .cartPrice{
+    display: flex;
+    height:100%;
+    line-height: 100rpx;
+}
+.cartFooter .cartPrice .allPrice text{
+    color: #e4393c;
+    font-weight: bold;
+    font-size: 32rpx;
+}
+.cartFooter .orderBuyBtn{
+    height: 100%;
+    background-color: #e4393c;
+    color: #fff;
+    padding: 0 40rpx;
+    font-weight: bold;
+    margin-left: 20rpx;
+}

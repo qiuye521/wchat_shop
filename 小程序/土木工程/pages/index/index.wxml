@@ -1,0 +1,10 @@
+
+<!-- <view wx:if="{{type===1}}">男</view>
+<view wx:elif="{{type===2}}">女</view>
+<view wx:else>保密</view>
+<block wx:if="{{flase}}">
+    <view>view1</view>
+    <view>view2</view>
+</block> -->
+<view wx:for="{{userlist}}" wx:key="id" class="username">{{item.name}}</view>
+<button bindtap="get">发出get请求</button>

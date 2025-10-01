@@ -1,0 +1,33 @@
+<view class="index">
+  <!---搜索导航-->
+  <Search></Search>
+  <!--商品轮播图-->
+  <view class="index_swiper">
+    <swiper indicator-dots autoplay circular>
+      <swiper-item wx:for="{{swiperData}}">
+        <image src="{{item.image_src}}"></image>
+      </swiper-item>
+    </swiper>
+  </view>
+  <!--图标导航-->
+  <view class="navIcon">
+    <navigator wx:for="{{catitemsData}}" wx:key="index" url="/pages/sort/sort" open-type="switchTab">
+      <image mode="widthFix" src="{{item.image_src}}"></image>
+    </navigator>
+  </view>
+  <!--商品分类-->
+  <view class="floor_goods">
+    <view class="goodsItem" wx:for="{{floorData}}" wx:key="index">
+    <!--标题-->
+      <view class="floorTitle">
+        <image mode="widthFix" src="{{item.floor_title.image_src}}"></image>
+      </view>
+      <!--图片-->
+      <view class="floorList">
+        <navigator wx:for="{{item.product_list}}" wx:for-index="id" wx:for-item="floor" wx:key="id" class="{{id == 0 ? 'bigImg' : 'smallImg'}}">
+          <image mode="scaleToFill" src="{{floor.image_src}}"></image>
+        </navigator>
+      </view>
+    </view>
+  </view>
+</view>

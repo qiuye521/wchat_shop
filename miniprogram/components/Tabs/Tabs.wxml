@@ -1,0 +1,11 @@
+<view class="navTabs">
+    <!--标题-->
+    <view class="tabsTitle">
+        <view class="tabsItem {{item.isAct ? 'active' : ''}}"wx:for="{{tabsTitle}}"wx:key="index" bindtap="tabTitleTap"data-index="{{index}}">{{item.value}}</view>
+    </view>
+    <!--内容-->
+    <view class="tabsContent">
+    <!--<slot>节点，用于承载组件引用时提供的子节点-->
+    <slot></slot>
+    </view>
+</view>

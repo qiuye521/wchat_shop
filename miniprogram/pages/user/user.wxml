@@ -1,0 +1,71 @@
+<!--登录-->
+<view class="userLogin">
+    <!-- 背景 -->
+    <image class="loginBg" src="{{userInfo.avatarUrl ? userInfo.avatarUrl : '../../icons/bg.jpg'}}"></image>
+    <view class="userContent">
+        <!--用户登录的情况下显示，用户头像和名称-->
+        <view class="userInfo" wx:if="{{userInfo.avatarUrl}}">
+            <view class="userImg">
+                <image src="{{userInfo.avatarUrl}}"></image>
+            </view>
+            <view class="userName">{{userInfo.nickName}}</view>
+        </view>
+        <!--用户没有登录，则显示立即登录按钮-->
+        <view class="loginBtn" wx:else>
+            <button bindtap="getUserInfo">立即登录</button>
+        </view>
+    </view>
+</view>
+<!--内容-->
+<view class="userMsg">
+    <!--收藏-->
+    <view class="userLike">
+        <navigator>
+            <view class="likeNum">0</view>
+            <view class="likeText">收藏店铺</view>
+        </navigator>
+        <navigator>
+            <view class="likeNum">0</view>
+            <view class="likeText">收藏商品</view>
+        </navigator>
+        <navigator>
+            <view class="likeNum">0</view>
+            <view class="likeText">关注商品</view>
+        </navigator>
+        <navigator>
+            <view class="likeNum">0</view>
+            <view class="likeText">我的足迹</view>
+        </navigator>
+    </view>
+    <!--订单-->
+    <view class="userOrder">
+        <navigator>
+            <view class="iconfont .icon-ding_dan"></view>
+            <view class="orderText">我的订单</view>
+        </navigator>
+        <navigator>
+            <view class="iconfont .icon-fukuantongzhi"></view>
+            <view class="orderText">待付款</view>
+        </navigator>
+        <navigator>
+            <view class="iconfont .icon-receipt-address"></view>
+            <view class="orderText">待收货</view>
+        </navigator>
+        <navigator>
+            <view class="iconfont .icon-tuihuotuikuan_dianpu"></view>
+            <view class="orderText">退款、退货</view>
+        </navigator>
+    </view>
+    <navigator url="/pages/addresslist/addresslist" class="msgItem">收货地址管理</navigator>
+    <view class="msgItem">
+        <view class="kefu">
+            <text>联系客服</text>
+            <text>400-618-49887</text>
+        </view>
+        <view>意见反馈</view>
+        <view>关于我们</view>
+    </view>
+    <view class="msgItem">
+    把应用推荐好友
+    </view>
+</view>
